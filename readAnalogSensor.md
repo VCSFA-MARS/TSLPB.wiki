@@ -30,3 +30,9 @@ typedef enum
 } TSLPB_AnalogSensor_t;
 ```
 
+# Usage
+
+``` c++
+TSLPB tslpb;
+uint16_t myCurrent = tslpb.readAnalogSensor(Current);
+```
