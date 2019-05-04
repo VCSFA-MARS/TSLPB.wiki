@@ -16,7 +16,6 @@
 * [[sleepUntilClearToSend]]   // NOT IMPLEMENTED
 * [[isClearToSend]]
 * [[pushDataToNSL]]
-* [[read8bitRegister]]
 
 # Variables, Constants, Definitions
 
