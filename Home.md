@@ -27,7 +27,7 @@ Basic information about the built in sensors and other components on the TSLPB
 
 ## Digital Sensors
 
-* [[LM75A]] Temperature Sensor
+* [[Digital Temperature Sensor]]
 * [Accelerometer](Inertial-Measurement-Unit)
 * [Gyroscope](Inertial-Measurement-Unit)
 * [Magnetometer](Inertial-Measurement-Unit)
