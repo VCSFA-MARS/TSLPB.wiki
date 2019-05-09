@@ -1,13 +1,13 @@
 # ThinSat Program: Twiggs Space Lab Payload Board Library
 
-# Setup
+## Setup
 
-# Controller Objects
+## Controller Objects
 
 * [[TSLPB]]
 * [[NSLbus]]
 
-# Functions
+## Functions
 
 * [[begin]]
 * [[readAnalogSensor]]
@@ -17,9 +17,13 @@
 * [[isClearToSend]]
 * [[pushDataToNSL]]
 
-# Variables, Constants, Definitions
+## Variables, Constants, Definitions
 
 [[isMagnetometerOverflow]]
+
+
+***
+
 
 # Twiggs Space Lab Payload Board
 
