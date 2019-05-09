@@ -20,3 +20,24 @@
 # Variables, Constants, Definitions
 
 [[isMagnetometerOverflow]]
+
+# Twiggs Space Lab Payload Board
+
+Basic information about the built in sensors and other components on the TSLPB
+
+## Digital Sensors
+
+* [[LM75A]] Temperature Sensor
+* [[MPU-9250]]
+* [Accelerometer](MPU-9250)
+* [Gyroscope](MPU-9250)
+* [Magnetometer](MPU-9250)
+
+## Analog Sensors
+
+* [[SFH2430]] Solar Sensor
+* [[TSL260-R-LF-ND]] Infra-red Sensor
+* [[TMP36GRTZ]] Internal Temperature
+* [[TMP36GRTZ]] External Temperature
+* [[INA169]] Current Monitor
+* [[]] Voltage Monitor
