@@ -39,4 +39,4 @@ Basic information about the built in sensors and other components on the TSLPB
 * [[TMP36GRTZ]] Internal Temperature
 * [[TMP36GRTZ]] External Temperature
 * [[INA169]] Current Monitor
-* [[]] Voltage Monitor
+* [[Voltage Monitor]]
