@@ -18,7 +18,7 @@ No arguments
 
 ``` c++
 if isClearToSend() {
-   pushToNSL(myData);
+   pushDataToNSL(myData);
 }
 ```
 
