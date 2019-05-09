@@ -25,6 +25,11 @@
 
 Basic information about the built in sensors and other components on the TSLPB
 
+## Processors and Storage
+
+* [[Arduino Pro Mini]]
+* [[EEPROM]]
+
 ## Digital Sensors
 
 * [[Digital Temperature Sensor]]
