@@ -61,3 +61,26 @@ And when you run the program, you will see the following on your serial monitor:
 
 > Register 0 contains: 255
 
+# Reading and Writing whole variables
+
+The functions above allow you to read and write one byte at a time, which can be useful. But many data types need more than one byte. Instead of writing your own code to break your data into individual bytes and save/load them, you can use these built-in library functions!
+
+## Saving a variable's contents to EEPROM
+
+Let's say you have a floating point variable, like 3.14159.
+
+``` c++
+float pi = 3.14159;
+```
+
+`float`s take up 4 bytes of memory (and they use a [cool scheme](https://www.h-schmidt.net/FloatConverter/IEEE754.html) to store their values without huge losses in precision across an incredibly wide range of values).
+
+With the TSLPB Library, you can save this value in one line:
+
+``` c++
+pb.writeMemVar(1, pi);
+```
+
+That will write your variable to the EEPROM chip starting at register 1. Since you passed a `float`, `writeMemVar()` will write 4 bytes, filling registers 1, 2, 3, and 4.
+
+**Warning: ** `writeMemVar()` doesn't know if you have other data on the EEPROM, and it will overwrite whatever was there. So it is important to know how much data your variables take up to prevent overwriting registers that you are already using to store data.
