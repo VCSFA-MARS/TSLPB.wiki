@@ -84,3 +84,24 @@ pb.writeMemVar(1, pi);
 That will write your variable to the EEPROM chip starting at register 1. Since you passed a `float`, `writeMemVar()` will write 4 bytes, filling registers 1, 2, 3, and 4.
 
 **Warning: ** `writeMemVar()` doesn't know if you have other data on the EEPROM, and it will overwrite whatever was there. So it is important to know how much data your variables take up to prevent overwriting registers that you are already using to store data.
+
+## Reading the EEPROM into a variable
+
+Now that we know how to save data types other than `byte`s, let's work on reading them back. If you have run the previous code, you will have some data in your EEPROM. 
+
+Let's say you want to retrieve a floating point value that starts at register 1.
+
+``` c++
+float newFloat;
+pb.readMemVar(1, newFloat);
+Serial.print("newFloat now contains: ");
+Serial.println(newFloat);
+```
+
+When that code runs, you will see the following on your serial monitor:
+
+> newFloat now contains: 3.14
+
+Easy as pi(e)!
+
+**Note:** Serial.print formats floating point values to truncate some of the decimal places.
