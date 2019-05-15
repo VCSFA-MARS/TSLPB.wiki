@@ -1,1 +1,1 @@
-![](images/VASPACE_logo.png)
+![](images/footerBanner.png)
