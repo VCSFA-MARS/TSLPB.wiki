@@ -1,5 +1,5 @@
 # ThinSat Program: Twiggs Space Lab Payload Board Library
-
+![](images/ThinSat-logo.png)
 ## Setup
 
 ## Controller Objects
