@@ -16,6 +16,10 @@
 * [[sleepUntilClearToSend]]   // NOT IMPLEMENTED
 * [[isClearToSend]]
 * [[pushDataToNSL]]
+* [getMemByte](EEPROM)
+* [putMemByte](EEPROM)
+* [readMemVar](EEPROM)
+* [writeMemVar](EEPROM)
 
 ## Variables, Constants, Definitions
 
