@@ -1,3 +1,5 @@
+![](images/circuit_banner_800.jpg)
+
 The TSLPB has a dedicated EEPROM memory module you can use to store data. Since it's nonvolatile, the data will persist even if your ThinSat powers down.
 
 Check out the example sketch `EEPROM` to see these functions in action.
