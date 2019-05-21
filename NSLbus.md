@@ -40,3 +40,6 @@ void loop() {
     }
     delay(5000);
 }
+```
+
+> **NOTE:** This does not conform to the NSL ICD, and would likely be rejected by the NSL "mothership." This code is only intended to show how to invoke serial commands on the NSLbus object.

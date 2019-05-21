@@ -8,7 +8,7 @@ uint16_t TSLPB::readAnalogSensor(TSLPB_AnalogSensor_t sensorName)
 
 ## Returns
 
-uint16_t containing raw value of the Arduino Pro Mini's ADC.
+uint16_t containing raw value of the Arduino Pro Mini's ADC (integer between 0 and 1023)
 
 The TSLPB uses a 10-bit Analog-to-Digital Converter. The 6 MSbs of the return value will always be 0.
 
