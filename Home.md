@@ -2,8 +2,6 @@
 
 ![](images/circuit_banner_800.jpg)
 
-## Setup
-
 ## Controller Objects
 
 * [[TSLPB]]
