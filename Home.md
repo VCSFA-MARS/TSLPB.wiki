@@ -57,7 +57,7 @@ Basic information about the built in sensors and other components on the TSLPB
 # Example Sketches
 
 * template - Starting point for writing your flight software
-* VCSFA ThinSat - VCSFA's ThinSat flight software.
+* [[VCSFA ThinSat]] - VCSFA's ThinSat flight software.
 * EEPROM - Examples and tutorial on using non-volatile memory
 * i2c_scanner - Find the I2C addresses of all the connected chips on your TSLPB
 * serial_plot - Demonstrates using the library and testing TSLPB sensor output
